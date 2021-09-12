@@ -1,1 +1,1 @@
-Today's stream:
+Today's stream: [[stream #1]]
