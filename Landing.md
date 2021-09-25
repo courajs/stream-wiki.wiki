@@ -1,6 +1,9 @@
-# Wednesday Sep 22, 2021
-Trying out a Zig office hours stream, where I'm happy to help debug other people's stuff.
-Until someone has something though, I'll work on [[HaveDB]] :)
+# Saturday Sep 25, 2021
+Working on [[HaveDB]] today - typechecking and type check error reporting
 
 TODO:
-- [ ] Make type structs, and type check values
+- [x] Make type structs
+- [ ] Make type checker interface
+- [ ] Add a couple simple type checking branches
+- [ ] Typecheck sums and products
+- [ ] Happy with failure reporting?
