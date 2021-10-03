@@ -3,14 +3,17 @@ Working on [[HaveDB]] today - Auto-bridging code & db types. Some fun comptime t
 
 TODO:
 - [ ] Fully bridge a very simple type (plain enums)
-  - [ ] to_full
-  - [ ] from_full
+  - [x] to_full
+  - [x] from_full
   - [ ] validate groupings
   - [ ] create TypeGroups
   - [ ] create dependencies list
   - [ ] specifying uniq
   - [ ] hash locking
   - [ ] suggesting uniq, hash lock
+  - [ ] field order locking???
+- [ ] Bridge structs - ignore recursive?
+- [ ] Bridge recursive structs
 - [ ] Bridge more complex types
   - [ ] signed ints
   - [ ] floats
