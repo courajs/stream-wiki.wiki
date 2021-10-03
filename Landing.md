@@ -5,15 +5,16 @@ TODO:
 - [ ] Fully bridge a very simple type (plain enums)
   - [x] to_full
   - [x] from_full
-  - [ ] validate groupings
   - [ ] create TypeGroups
   - [ ] create dependencies list
   - [ ] specifying uniq
   - [ ] hash locking
   - [ ] suggesting uniq, hash lock
   - [ ] field order locking???
-- [ ] Bridge structs - ignore recursive?
-- [ ] Bridge recursive structs
+- [ ] Bridge unions
+  - [ ] validate groupings
+  - [ ] handle all recursive stuff
+- [ ] Bridge structs
 - [ ] Bridge more complex types
   - [ ] signed ints
   - [ ] floats
