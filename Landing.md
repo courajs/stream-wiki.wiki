@@ -1,9 +1,23 @@
-# Saturday Sep 25, 2021
-Working on [[HaveDB]] today - typechecking and type check error reporting
+# Sunday, Oct 3
+Working on [[HaveDB]] today - Auto-bridging code & db types
 
 TODO:
-- [x] Make type structs
-- [ ] Make type checker interface
-- [ ] Add a couple simple type checking branches
-- [ ] Typecheck sums and products
-- [ ] Happy with failure reporting?
+- [ ] Fully bridge a very simple type (plain enums)
+  - [ ] to_full
+  - [ ] from_full
+  - [ ] validate groupings
+  - [ ] create TypeGroups
+  - [ ] create dependencies list
+  - [ ] specifying uniq
+  - [ ] hash locking
+  - [ ] suggesting uniq, hash lock
+- [ ] Bridge more complex types
+  - [ ] signed ints
+  - [ ] floats
+  - [ ] arrays
+  - [ ] single-item pointers
+  - [ ] slices
+  - [ ] optionals
+  - [ ] structs
+  - [ ] unions
+- [ ] detect value cycles?
