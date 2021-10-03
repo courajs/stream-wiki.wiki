@@ -1,5 +1,5 @@
 # Sunday, Oct 3
-Working on [[HaveDB]] today - Auto-bridging code & db types
+Working on [[HaveDB]] today - Auto-bridging code & db types. Some fun comptime type-reflection stuff going on today
 
 TODO:
 - [ ] Fully bridge a very simple type (plain enums)
