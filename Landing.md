@@ -1,13 +1,13 @@
-# Sunday, Oct 3
+# Saturday, Oct 9
 Working on [[HaveDB]] today - Auto-bridging code & db types. Some fun comptime type-reflection stuff going on today
 
 TODO:
 - [ ] Fully bridge a very simple type (plain enums)
   - [x] to_full
   - [x] from_full
-  - [ ] create TypeGroups
-  - [ ] create dependencies list
-  - [ ] specifying uniq
+  - [x] create TypeGroups
+  - [x] create dependencies list
+  - [x] specifying uniq
   - [ ] hash locking
   - [ ] suggesting uniq, hash lock
   - [ ] field order locking???
